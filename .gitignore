@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# configurações, chave da API, gravação da voz, caches e projetos de tradução
+data/
+
+# binários do LunaHook (o instalar.bat baixa do LunaTranslator)
+vn_hook/bin/
+
+*.log
+.env
+.vscode/
+.idea/

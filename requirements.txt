@@ -1,0 +1,13 @@
+# torch, torchvision e torchaudio são instalados pelo instalar.bat (versão com CUDA quando há placa NVIDIA)
+numpy==1.26.4
+scipy==1.17.1
+pillow==12.2.0
+requests==2.34.2
+keyboard==0.13.5
+sounddevice==0.5.5
+soundfile==0.14.0
+gTTS==2.5.4
+tzdata==2026.2
+openai-whisper==20250625
+easyocr==1.7.2
+opencv-python-headless==4.9.0.80

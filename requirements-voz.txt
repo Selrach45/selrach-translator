@@ -1,0 +1,4 @@
+# voz clonada (XTTS v2). No Windows o TTS precisa do Microsoft C++ Build Tools para compilar.
+TTS==0.22.0
+transformers==4.35.2
+tokenizers==0.15.2
