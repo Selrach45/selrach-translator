@@ -3,7 +3,7 @@
 $ErrorActionPreference = "Continue"
 $ProgressPreference = "SilentlyContinue"
 Set-Location -LiteralPath $PSScriptRoot
-$Host.UI.RawUI.WindowTitle = "Chape Tradutor - instalação"
+$Host.UI.RawUI.WindowTitle = "Selrach Translator - instalação"
 
 $LunaUrl = "https://github.com/HIllya51/LunaTranslator/releases/download/v12.1.3.9/LunaTranslator_x64.zip"
 $LunaArquivos = "LunaHost64.dll", "LunaHook32.dll", "LunaHook64.dll", "LunaSubprocess32.exe", "LunaSubprocess64.exe"
@@ -45,7 +45,7 @@ function Pip([string[]]$argumentos) {
 }
 
 Write-Host ""
-Write-Host "  Chape Tradutor" -ForegroundColor Magenta
+Write-Host "  Selrach Translator" -ForegroundColor Magenta
 Write-Host "  Instala tudo dentro desta pasta (.venv). Pode rodar de novo quando quiser: o que já está instalado é pulado."
 
 Etapa "Python 3.11"
@@ -134,7 +134,7 @@ if (-not $faltam) {
 }
 
 Etapa "Atalho"
-$destino = Join-Path ([Environment]::GetFolderPath("Desktop")) "Chape Tradutor.lnk"
+$destino = Join-Path ([Environment]::GetFolderPath("Desktop")) "Selrach Translator.lnk"
 if ((Test-Path $destino) -or (Pergunta "Criar um atalho na área de trabalho?")) {
     $ws = New-Object -ComObject WScript.Shell
     $atalho = $ws.CreateShortcut($destino)

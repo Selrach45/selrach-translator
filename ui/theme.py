@@ -84,10 +84,10 @@ def janela_escura(janela: tk.Misc) -> None:
 def apply_theme(root: tk.Tk) -> None:
     try:
         # ícone próprio na barra de tarefas em vez do ícone do Python
-        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("ChapeTradutor")
+        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("SelrachTranslator")
     except Exception:
         pass
-    root.title("Chape Tradutor")
+    root.title("Selrach Translator")
     root.geometry(WINDOW_GEOMETRY)
     root.minsize(*WINDOW_MIN_SIZE)
     root.configure(bg=BG)

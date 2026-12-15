@@ -35,7 +35,7 @@ class App:
         tk.Label(marca, text="", bg=theme.SIDEBAR, fg=theme.ACCENT, font=(theme.FONT_ICONS, 20)).pack(side="left", padx=(0, 10))
         txt = tk.Frame(marca, bg=theme.SIDEBAR)
         txt.pack(side="left")
-        tk.Label(txt, text="Chape", bg=theme.SIDEBAR, fg=theme.TEXT, font=(theme.FONT_DISPLAY, 16, "bold")).pack(anchor="w")
+        tk.Label(txt, text="Selrach", bg=theme.SIDEBAR, fg=theme.TEXT, font=(theme.FONT_DISPLAY, 16, "bold")).pack(anchor="w")
         tk.Label(txt, text="Tradutor", bg=theme.SIDEBAR, fg=theme.MUTED, font=font(9)).pack(anchor="w")
         for nome in theme.PAGINAS:
             b = NavButton(lateral, nome, lambda n=nome: self.ir_para(n))

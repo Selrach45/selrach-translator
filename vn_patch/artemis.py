@@ -176,7 +176,7 @@ class JogoArtemis:
                 alterados[nome] = novo.encode("utf-8")
         destino = destino or (self.pasta / self.nome_patch)
         if alterados:
-            alterados[MARCA] = "Patch PT-BR gerado pelo Chape Tradutor. Apague este .pfs para voltar ao original.\n".encode("utf-8")
+            alterados[MARCA] = "Patch PT-BR gerado pelo Selrach Translator. Apague este .pfs para voltar ao original.\n".encode("utf-8")
             tmp = destino.with_name(destino.name + ".tmp")
             escrever_pfs(tmp, alterados)
             tmp.replace(destino)

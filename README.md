@@ -1,4 +1,4 @@
-# Chape Tradutor
+# Selrach Translator
 
 Tradutor para Windows feito para quem joga com gente de fora e joga coisa em japonês. São três frentes:
 
